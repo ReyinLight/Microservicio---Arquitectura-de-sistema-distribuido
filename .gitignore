@@ -39,4 +39,4 @@ docker-compose.override.yml
 *.zip
 .env
 .env.local
-
+.env.prod

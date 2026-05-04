@@ -86,12 +86,18 @@ git clone https://github.com/tuusuario/curso-microservices.git
 cd curso-microservices
 ```
 
-2. Inicia la infraestructura con Docker:
+2. Configura las variables de entorno (opcional):
+```bash
+cp .env.example .env
+# Edita .env con tus credenciales preferidas
+```
+
+3. Inicia la infraestructura con Docker:
 ```bash
 docker-compose up -d
 ```
 
-3. Compila el proyecto:
+4. Compila el proyecto:
 ```bash
 mvn clean install
 ```
