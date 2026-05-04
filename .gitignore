@@ -1,0 +1,42 @@
+# Maven
+target/
+*.jar
+*.war
+*.rar
+.m2/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# Gradle
+.gradle/
+build/
+
+# Spring Boot
+*.log
+application-dev.properties
+application-prod.properties
+
+# Database
+*.db
+*.sqlite
+
+# Docker
+docker-compose.override.yml
+
+# Otros
+*.zip
+.env
+.env.local
+
